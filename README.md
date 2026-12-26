@@ -52,6 +52,7 @@ flowchart LR
 ## Quick start (Windows)
 
 1. **Download** `card-ledger-<version>-windows-x64.zip` from [Releases](https://github.com/mbustos27/card-ledger/releases/latest) and unzip it.
+   To check that a zip was built by this repository (releases after 0.1.1): `gh attestation verify <file> -R mbustos27/card-ledger`.
 2. **Export your collection** from Collectr. Collectr explains how on its [Import / Export help page](https://getcollectr.notion.site/Import-Export-Your-Collection-9aa6e5f4d0cd4efb995dadc992760c8e); the CSV arrives by email. Save it next to `card-ledger.exe`.
 3. **Run these** in a terminal in that folder:
 
